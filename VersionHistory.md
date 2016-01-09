@@ -1,3 +1,8 @@
+* **Alpha 3.1**: 2016-01-09
+	* Avoid ObjectMap application crash when ICP return nans in transformation result. Now if that happens, that iteration is ignored. If all iteration fails, then we keep the guess as result.
+	* Added logs in all the application for debugging and data-processing purposes.
+	* Added Matlab scripts to analyse data from application.
+
 * **Alpha 3.0**: 2016-01-08
 	* Fixed bug in reprojection to images.
 	* Exiting iterations in ICP to prevent unnecessary iterations.
