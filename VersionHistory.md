@@ -1,4 +1,11 @@
-* **Alpha 3.1**: 2016-01-09
+* **Alpha 4.1**: 2016-01-12
+	* Storing copy of configuration file into log folder to replicate experiments.
+	*  Debugged weird problem of nans in ekf. The source was using a bad imudata file. It had commas separating values and need to have tabs.
+
+* **Alpha 4.0**: 2016-01-12
+	* Added Linux compatibility
+	* Improved GUI - toggles for visualization, separate cameras in viewports, improved text outputs
+	* An ICP result must now be a valid translation AND have a good score. (relax parameters to accept more clouds)
 	* Avoid ObjectMap application crash when ICP return nans in transformation result. Now if that happens, that iteration is ignored. If all iteration fails, then we keep the guess as result.
 	* Added logs in all the application for debugging and data-processing purposes.
 	* Added Matlab scripts to analyse data from application.
